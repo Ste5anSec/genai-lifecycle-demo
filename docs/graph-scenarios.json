@@ -1,0 +1,44 @@
+{
+  "title": "Learn with GenAI / Public case",
+  "repository_url": "https://github.com/Ste5anSec/genai-lifecycle-demo",
+  "provenance": "Presentation derived from existing public material. Full MatrixBound implementation is excluded.",
+  "groups": [
+    {
+      "id": "RESOURCE LIFECYCLE",
+      "nodes": [
+        {
+          "id": "RESOURCE-CLEANUP",
+          "rule": "Release connections and workers after completion or failure.",
+          "url": "https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md",
+          "source_record": {
+            "file": "README.md",
+            "revision": "f8162a0fb89a2392cdb35776010396c5ec2fd320",
+            "basis": "existing public case summary"
+          },
+          "outcome": "The public case describes nine regression tests evaluating a local cleanup change.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Request completes normally.",
+              "expected": "Connections and workers are released.",
+              "state": "planned",
+              "result_note": "No target rerun in this documentation update. Basis: planned.",
+              "evidence": []
+            },
+            {
+              "kind": "negative",
+              "label": "Request fails.",
+              "expected": "Resources are released. The public summary reports resources left open in the original app.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

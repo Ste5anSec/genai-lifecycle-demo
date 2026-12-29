@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "ba29297b6c4f8486",
+      "type": "text",
+      "x": 0,
+      "y": -230,
+      "width": 1700,
+      "height": 170,
+      "text": "# Learn with GenAI / Public case / Boundary graph\n\nGreen: normal · Pink: negative · Color is not pass/fail.\nPLANNED: execution unconfirmed. Lines show catalog membership.\nOpen GRAPH.md for the picture; select a scenario to read its source and result."
+    },
+    {
+      "id": "9440c534d977e91f",
+      "type": "text",
+      "x": 485,
+      "y": 611,
+      "width": 390,
+      "height": 150,
+      "text": "## RESOURCE-CLEANUP\nRESOURCE LIFECYCLE\n\nRelease connections and workers after completion or failure.\n\n[Source](https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "25b0c19c3ef1b2a5",
+      "type": "text",
+      "x": 950,
+      "y": 436,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nRequest completes normally.\n\nExpected: Connections and workers are released.\n\nResult: No target rerun in this documentation update. Basis: planned.\n\nRule outcome: The public case describes nine regression tests evaluating a local cleanup change.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "852eac9c06f8f939",
+      "type": "text",
+      "x": 950,
+      "y": 836,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nRequest fails.\n\nExpected: Resources are released. The public summary reports resources left open in the original app.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: The public case describes nine regression tests evaluating a local cleanup change.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/genai-lifecycle-demo/blob/f8162a0fb89a2392cdb35776010396c5ec2fd320/README.md)",
+      "color": "#ef83ae"
+    }
+  ],
+  "edges": [
+    {
+      "id": "dc01910c6ed9de8c",
+      "fromNode": "9440c534d977e91f",
+      "fromSide": "right",
+      "toNode": "25b0c19c3ef1b2a5",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PLANNED"
+    },
+    {
+      "id": "4dd341d9a42eb01a",
+      "fromNode": "9440c534d977e91f",
+      "fromSide": "right",
+      "toNode": "852eac9c06f8f939",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    }
+  ]
+}
